@@ -3,4 +3,4 @@
 I'm Dean Jones - A Y13 doing my A-Levels: computer science, maths, further maths and physics
 ## GitHub Stats
 
-![GitHub Stats Card](https://ghstats.dev/api/card?username=jonesy200&theme=midnight_sakura&hide=issues%2Cstreak)
+![GitHub Stats Card](https://ghstats.deanjonesy.xyz/api/card?username=jonesy200&theme=midnight_sakura&hide=issues%2Cstreak)
